@@ -21,10 +21,11 @@ files can be found below. Edits can be made in one of two ways:
 - Edit the file directly as described above.
   - If you are adding a new file in place of the old one and want to just copy
     that data in, follow these steps:
-    - Save your data as a csv with the same column names
-    - Open your csv in a text editor
-    - Copy all of the data from there into the GitHub editor
-    - 'Commit Changes'
+    - Navigate to `assets/data`
+    - Click ["Upload Files"](https://cloud.githubusercontent.com/assets/7108211/21275083/1f6149be-c399-11e6-8772-4cb931a58337.png)
+    - Drag the new data on to the screen (or select it when prompted)
+    - Click "Commit Changes" (adding an optional message if desired)
+    - NOTE: this will replace the previous data set
 - You can also make changes using `git` from the command-line or the
 [Github Desktop](https://desktop.github.com/) editor.
 
