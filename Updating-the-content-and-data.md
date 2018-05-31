@@ -34,7 +34,7 @@ files can be found below. Edits can be made in one of two ways:
 The main data powering the site. Columns for additional years can be added as
 long as the 'Indicators' are still named the same things. Rows with additional
 countries can be added as well. All of the values should be numeric (for
-instance, "<0.1" will cause a display error).
+instance, "<0.1" or " 367,011.00 " will cause a display error).
 
 ##### links.csv
 
